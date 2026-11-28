@@ -52,6 +52,8 @@ abbr --add k kubectl
 abbr --add ver 'cat /etc/*-release'
 abbr --add whoson 'last -w | tac'
 abbr --add details get_machine_info
+abbr --add sysu "systemctl --user"
+
 
 function setupconfig --description 'Run the remote setupconfig bootstrap'
     command curl -fsSL https://raw.githubusercontent.com/tychart/linuxstuff/main/setupconfig/setupconfig.sh | command bash -s -- $argv
