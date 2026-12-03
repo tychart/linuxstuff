@@ -42,6 +42,11 @@ set visualbell
 set laststatus=2
 set cursorline
 
+" Adds tab and shift + tab indenting
+vnoremap <Tab> >gv
+vnoremap <S-Tab> <gv
+
+
 " Terminal cursor shapes: blinking block in Normal, blinking bar in Insert,
 " blinking underline in Replace. Terminal support may vary.
 let &t_SI = "\<Esc>[5 q"
